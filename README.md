@@ -2,7 +2,7 @@
 
 ## Step 1 :
 
-Download all the files with word tables, class by class and per education form, from Google Suite to the three restective folders: `diplomas-bgschool-{distant,present,stavanger}/$i-grade/`. The forst line of the script `./1_copy_tables_to_displomas-folders.sh` brings the data from Google Disk.
+Download all the files with word tables, class by class and per education form, from Google Suite to the three restective folders: `diplomas-bgschool-{distant,present,stavanger}/$i-grade/`. The first line of the script `./1_copy_tables_to_displomas-folders.sh` brings the data from Google Disk.
 
 ```
 ./1_copy_tables_to_displomas-folders.sh
