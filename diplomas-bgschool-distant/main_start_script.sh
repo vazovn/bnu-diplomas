@@ -3,6 +3,7 @@
 
 for i in `ls`; do 
    if [[ -d $i ]]; then
+      echo "Copying to directory $i"
       cp start_script.sh $i
       cd $i
       /bin/bash start_script.sh
