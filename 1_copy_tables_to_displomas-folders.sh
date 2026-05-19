@@ -6,7 +6,13 @@
 ## where $year is the school year and $eduform is present, distant or stavanger
 
 ## Pull from Google Disk
-FOLDER_URL="https://drive.google.com/drive/folders/1IV3HPtcDKJYTiNrzzgEuez5UP--n_1v_"
+
+# 2026
+#FOLDER_URL="https://drive.google.com/drive/folders/1IV3HPtcDKJYTiNrzzgEuez5UP--n_1v_"
+
+# 2025
+FOLDER_URL="https://drive.google.com/drive/folders/1IIXsibWAAX7K3B2fvOu_hI3R-Qny9yWe"
+
 gdown --folder "$FOLDER_URL"
 
 ## Process
@@ -27,3 +33,6 @@ for eduform in present distant stavanger; do
        fi
     done
 done
+
+echo "Now, enter each directory /diplomas-bgschool-{present,distant,stavanger}}-teachers/XX-grade and run the script `main_start_script.sh`"
+echo "It will generate the diplomas for every grade and convert them to PDF"
