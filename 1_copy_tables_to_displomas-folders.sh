@@ -21,11 +21,7 @@ read -p "Enter year: " year
 for eduform in present distant stavanger; do
     for i in {1..12}; do
        if [[ -f "Подготовка-за-дипломите-$year/diplomas-bgschool-$eduform-teachers/$i-grade/$i-grade-data-table-word.docx" ]] ; then
-          echo "There is a class $eduform-$i-grade"
-          if [[ ! -d diplomas-bgschool-$eduform/$i-grade/ ]] ; then
-             mkdir diplomas-bgschool-$eduform/$i-grade/
-             echo "The directory for $eduform-$i-grade was missing. Created now!!"
-          fi
+          echo "Class $eduform-$i-grade exists in $year."
           cp \
           "./Подготовка-за-дипломите-$year/diplomas-bgschool-$eduform-teachers/$i-grade/$i-grade-data-table-word.docx" \
           "./diplomas-bgschool-$eduform/$i-grade/"
@@ -34,5 +30,5 @@ for eduform in present distant stavanger; do
     done
 done
 
-echo "Now, enter each directory /diplomas-bgschool-{present,distant,stavanger}}-teachers/XX-grade and run the script `main_start_script.sh`"
+echo "Now, enter each directory /diplomas-bgschool-{present,distant,stavanger}}/XX-grade and run the script `main_start_script.sh`"
 echo "It will generate the diplomas for every grade and convert them to PDF"

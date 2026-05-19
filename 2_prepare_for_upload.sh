@@ -9,16 +9,34 @@
 # Then you can upload them from UPLOAD folder to Google Suite at one step only
 
 
-cd ./diplomas-bgschool-present
-for i in {1..11}; do cp -rf $i-grade/PDF-PRESENT-$i-GRADE ../UPLOAD/; done
-cd ..
+for i in {1..12}; do 
+   if [[ -d diplomas-bgschool-present/$i-grade/PDF-PRESENT-$i-grade ]]; then 
+       cp -rf diplomas-bgschool-present/$i-grade/PDF-PRESENT-$i-grade UPLOAD/
+       echo "PDF PRESENT COPIED!"
+   else
+       echo "PDF PRESENT not found!"
+   fi
+done
 
-cd ./diplomas-bgschool-stavanger
-for i in {1..11}; do cp -rf $i-grade/PDF-STAVANGER-$i-GRADE ../UPLOAD/; done
-cd ..
 
-cd ./diplomas-bgschool-distant
-for i in {1..11}; do cp -rf $i-grade/PDF-DISTANT-$i-GRADE ../UPLOAD/; done
-cd ..
+for i in {1..12}; do 
+   if [[ -d diplomas-bgschool-stavanger/$i-grade/PDF-STAVANGER-$i-grade ]]; then 
+       cp -rf diplomas-bgschool-stavanger/$i-grade/PDF-STAVANGER-$i-grade UPLOAD/
+       echo "PDF STAVANGER COPIED!"
+   else
+       echo "PDF STAVANGER not found!"
+   fi
+done
+
+
+for i in {1..12}; do 
+   if [[ -d diplomas-bgschool-distant/$i-grade/PDF-DISTANT-$i-grade ]]; then 
+       cp -rf diplomas-bgschool-distant/$i-grade/PDF-DISTANT-$i-grade UPLOAD/
+       echo "PDF DISTANT COPIED!"
+   else
+       echo "PDF DISTANT not found!"
+   fi
+done
 
 echo "All diplomas copied to UPLOAD!"
+

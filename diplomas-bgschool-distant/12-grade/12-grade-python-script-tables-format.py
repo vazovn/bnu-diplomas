@@ -143,7 +143,7 @@ def populate_template(row):
 
 
 # Input word and output csv files
-docx_filename = '8-grade-data-table-word.docx'  # Replace with the path to your .docx file
+docx_filename = '12-grade-data-table-word.docx'  # Replace with the path to your .docx file
 csv_filename = docx_filename+'.csv'     # Replace with the desired path for the .csv file
 
 # Covnvert word table to csv
@@ -153,7 +153,7 @@ docx_table_to_csv(docx_filename, csv_filename)
 data = pd.read_csv(csv_filename)  # Adjust the file path and format as needed
 
 # Load the template document with placeholders
-template_path = '8-grade-template.docx'
+template_path = '12-grade-template.docx'
 
 # Generate documents
 for idx, row in data.iterrows():
