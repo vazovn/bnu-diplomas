@@ -12,9 +12,9 @@
 for i in {1..12}; do 
    if [[ -d diplomas-bgschool-present/$i-grade/PDF-PRESENT-$i-grade ]]; then 
        cp -rf diplomas-bgschool-present/$i-grade/PDF-PRESENT-$i-grade UPLOAD/
-       echo "PDF PRESENT COPIED!"
+       echo "PDF $i-grade-PRESENT COPIED!"
    else
-       echo "PDF PRESENT not found!"
+       echo "PDF $i-grade-PRESENT not found!"
    fi
 done
 
@@ -22,9 +22,9 @@ done
 for i in {1..12}; do 
    if [[ -d diplomas-bgschool-stavanger/$i-grade/PDF-STAVANGER-$i-grade ]]; then 
        cp -rf diplomas-bgschool-stavanger/$i-grade/PDF-STAVANGER-$i-grade UPLOAD/
-       echo "PDF STAVANGER COPIED!"
+       echo "PDF $i-grade-STAVANGER COPIED!"
    else
-       echo "PDF STAVANGER not found!"
+       echo "PDF $i-grade-STAVANGER not found!"
    fi
 done
 
@@ -32,9 +32,9 @@ done
 for i in {1..12}; do 
    if [[ -d diplomas-bgschool-distant/$i-grade/PDF-DISTANT-$i-grade ]]; then 
        cp -rf diplomas-bgschool-distant/$i-grade/PDF-DISTANT-$i-grade UPLOAD/
-       echo "PDF DISTANT COPIED!"
+       echo "PDF $i-grade-DISTANT COPIED!"
    else
-       echo "PDF DISTANT not found!"
+       echo "PDF $i-grade-DISTANT not found!"
    fi
 done
 

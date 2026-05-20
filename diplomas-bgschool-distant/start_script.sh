@@ -4,7 +4,7 @@ GRADE=
 DIPLOMA=
 GRADE_BIS=
 
-
+## Get the GRADE
 for file in `ls | grep -E '^[1-9]{1,2}-grade|^[1-9]{1}-grade'`; do
 
   echo $file
@@ -23,9 +23,10 @@ for file in `ls | grep -E '^[1-9]{1,2}-grade|^[1-9]{1}-grade'`; do
   fi
 done
 
-
+# Run the main code
 python3 "$GRADE"-grade-python-script-tables-format.py
 
+# Manage the PDF directory with Diplomas
 if [[ -d PDF-DISTANT-$GRADE-grade ]] ; then
     rm -rf PDF-DISTANT-$GRADE-grade
     mkdir PDF-DISTANT-$GRADE-grade
@@ -39,8 +40,8 @@ fi
 mv *.pdf PDF-DISTANT-$GRADE-grade
 echo "Moved the PDF files to the PDF directory"
 
-## remove the docx versions
-for file in `ls | grep -E '^[1-9]{3}'`; do
+## remove the docx versions of diplomas
+for file in `ls | grep -E "^'?[0-9]{3}"`; do
   DIPLOMA=${file:0:1}
   if [[ $DIPLOMA !=  $GRADE ]]; then
      rm $DIPLOMA*
@@ -50,3 +51,8 @@ for file in `ls | grep -E '^[1-9]{3}'`; do
     echo "Delete docx files manually"
   fi
 done
+
+## remove docx tables files from the teachers and the respective csv versions
+rm $GRADE-grade-data-table-word.docx
+rm $GRADE-grade-data-table-word.docx.csv
+echo "Deleted the data-table docx and cvs files"

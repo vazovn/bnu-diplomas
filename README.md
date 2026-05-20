@@ -25,3 +25,18 @@ The script `start_script.sh` pepares the GRADE (digit), runs the **MAIN WORKING 
 Run the script `2_prepare_for_upload.sh`
 
 The script copies the PDF folders with ready diplomas to UPLOAD folder. Then all diplomas can be upload them from UPLOAD folder to Google Suite at one step only
+
+
+## Management if needed when testing
+
+### Delete all data-table (word/csv) files and the PDF in
+from within ~/bnu-diplomas/diplomas-bgschool-stavanger
+from within ~/bnu-diplomas/diplomas-bgschool-present
+from within ~/bnu-diplomas/diplomas-bgschool-distant
+
+for i in {1..12}; do echo "Directory is $i"; if [[ -d $i-grade ]]; then cd $i-grade; echo `ls -ls` ;  rm $i-grade-data-table-word.docx; echo "Removed data-table word file"; cd .. ; fi ; done
+
+for i in {1..12}; do echo "Directory is $i"; if [[ -d $i-grade ]]; then cd $i-grade; echo `ls -ls` ;  rm $i-grade-data-table-word.docx.csv; echo "Removed data-table csv file"; cd .. ; fi ; done
+
+for i in {1..12}; do echo "Directory is $i"; if [[ -d $i-grade ]]; then cd $i-grade; echo `ls -ls` ;  rm -rf PDF-*-$i-grade; echo "Removed PDF directory"; cd .. ; fi ; done
+

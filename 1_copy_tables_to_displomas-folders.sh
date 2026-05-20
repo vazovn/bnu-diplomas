@@ -30,5 +30,5 @@ for eduform in present distant stavanger; do
     done
 done
 
-echo "Now, enter each directory /diplomas-bgschool-{present,distant,stavanger}}/XX-grade and run the script `main_start_script.sh`"
+echo "Now, enter each directory /diplomas-bgschool-{present,distant,stavanger}} and run the script `main_start_script.sh`"
 echo "It will generate the diplomas for every grade and convert them to PDF"
