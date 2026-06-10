@@ -6,7 +6,7 @@ GRADE_BIS=
 
 
 ## Get the GRADE
-for file in `ls | grep -E '^[1-9]{1,2}-grade|^[1-9]{1}-grade'`; do
+for file in `ls | grep -E '^[0-9]{1,2}-grade|^[1-9]{1}-grade'`; do
 
   echo $file
 
