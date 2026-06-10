@@ -116,7 +116,7 @@ def populate_template(row):
                 elif key == 'Name':
                     name = str(value)
 
-        filename = doc_number+'-'+name
+        filename = doc_number.strip()+'-'+name.strip()
 
         # In the tables in the certificate
         for table in doc.tables:
