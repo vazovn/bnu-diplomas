@@ -8,10 +8,8 @@
 ## Pull from Google Disk
 
 # 2026
-#FOLDER_URL="https://drive.google.com/drive/folders/1IV3HPtcDKJYTiNrzzgEuez5UP--n_1v_"
+FOLDER_URL="https://drive.google.com/drive/folders/1IV3HPtcDKJYTiNrzzgEuez5UP--n_1v_"
 
-# 2025
-FOLDER_URL="https://drive.google.com/drive/folders/1IIXsibWAAX7K3B2fvOu_hI3R-Qny9yWe"
 
 gdown --folder "$FOLDER_URL"
 
@@ -30,5 +28,5 @@ for eduform in present distant stavanger; do
     done
 done
 
-echo "Now, enter each directory /diplomas-bgschool-{present,distant,stavanger}} and run the script `main_start_script.sh`"
+echo "Now, enter each directory /diplomas-bgschool-{present,distant,stavanger}} and run the script _main_start_script.sh_"
 echo "It will generate the diplomas for every grade and convert them to PDF"
